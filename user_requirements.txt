@@ -1,0 +1,19 @@
+PROJECT: sp-API-20251113-181040
+OWNER: sp
+TYPE: API Development Project
+
+USER REQUIREMENTS:
+You need to expose an API for accessing product specifications such as product name, category, brand etc. from the database. The data will be in JSON format and will have a flexible schema. Additionally, create sample data and save it in the dynamodb database. Trigger API endpoint to retrieve sample data.
+
+KEY REQUIREMENTS:
+1. API for accessing product specifications (name, category, brand, etc.)
+2. Data in JSON format with flexible schema
+3. DynamoDB database integration
+4. Sample data creation and storage
+5. API endpoint testing to retrieve sample data
+
+DELIVERABLES:
+- REST API endpoints
+- DynamoDB table design
+- Sample data insertion
+- API testing capabilities
